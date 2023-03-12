@@ -9,7 +9,11 @@ This is a list of all the parts needed to make this project. Many of the smaller
 | [BME280 Breakout](https://www.sparkfun.com/products/13676) | <img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/BOM_BME280.jpg" height="100"> |
 | [Male Headers](https://www.adafruit.com/product/3002)<br>These are shorter than standard headers. | <img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/BOM_Feather_Male_Headers.jpg" height="100"> |
 | [Female Headers](https://www.adafruit.com/product/2940)<br>These are shorter than standard headers. | <img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/BOM_Feather_Female_Headers.jpg" height="100"> |
-| [5V, 1A Power Supply](https://www.adafruit.com/product/501)<br>Any power supply that produces 5V at 1A or more will work. You probably don't even need 1A on the power supply. | <img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/BOM-PSU.JPG" height="100"> |
+| [5V, 1A Power Supply](https://www.adafruit.com/product/501)<br>Any power supply that produces 5V at 1A or more will work. You probably don't even need 1A on the power supply. | <img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/BOM_PSU.jpg" height="100"> |
+| [USB Power Entry PCB](https://oshpark.com/shared_projects/DeTFANqL)<br>Custom PCB designed by me. | <img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/BOM_USB_PCB.jpg" height="100"> |
+| [USB Type C Plug](https://www.digikey.com/en/products/detail/cui-devices/UJC-VP-3-SMT-TR/14310511) | <img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/BOM_USB_TYPE_C_Plug.jpg" height="100"> |
+| [Resistors, 5.1K, 603 Size](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RMCF0603FT5K10/1760908)<br>You need two of these. | <img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/BOM_5.1K_Resistor.jpg" height="50"><img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/BOM_5.1K_Resistor.jpg" height="50"> |
+
 
 # Fasteners
 I bought these parts from McMaster-Carr. The links below are for packages of more than one, so you only need to buy one of each.
