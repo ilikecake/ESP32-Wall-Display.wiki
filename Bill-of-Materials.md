@@ -3,10 +3,12 @@ This is a list of all the parts needed to make this project. Many of the smaller
 # Hardware
 | Part | Description |
 | --- | --- |
-| [QT Py ESP32-S2 with uFL](https://www.adafruit.com/product/5348)<br>You can also use the version with a built-in antenna, and skip the external antenna. This might affect the wifi range. | <img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/BOM-QT_PY.JPG" height="100"> |
-| [50mm Flat Antenna](https://www.digikey.com/en/products/detail/molex/1461530050/5455885)<br> Molex P/N: 1461530050 | <img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/BOM-antenna.JPG" height="100"> |
-| [STEMMA QT Cable, 100mm Length](https://www.adafruit.com/product/4210)<br>Other cables will work, needs to have JST-SH 4-pin connector on one end. | <img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/BOM-STEMMA_Wire.JPG" height="100"> |
-| [BME280 Breakout](https://www.sparkfun.com/products/13676) | <img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/BOM-BME280.JPG" height="100"> |
+| [ESP32-S3 Feather](https://www.adafruit.com/product/5477)<br>In theory any feather board with wifi should work, but you will probably need to mess with the libraries to get it to work if you use something else. | <img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/BOM_Feather_ESP32-S3.jpg" height="100"> |
+| [Feather OLED Display](https://www.adafruit.com/product/4650) | <img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/BOM_Feather_OLED_128x64.JPG" height="100"> |
+| [Neopixel](https://www.adafruit.com/product/1312)<br>You only need one, but they come in 4 packs. | <img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/BOM_Neopixel.jpg" height="100"> |
+| [BME280 Breakout](https://www.sparkfun.com/products/13676) | <img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/BOM_BME280.jpg" height="100"> |
+| [Male Headers](https://www.adafruit.com/product/3002)<br>These are shorter than standard headers. | <img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/BOM_Feather_Male_Headers.jpg" height="100"> |
+| [Female Headers](https://www.adafruit.com/product/2940)<br>These are shorter than standard headers. | <img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/BOM_Feather_Female_Headers.jpg" height="100"> |
 | [5V, 1A Power Supply](https://www.adafruit.com/product/501)<br>Any power supply that produces 5V at 1A or more will work. You probably don't even need 1A on the power supply. | <img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/BOM-PSU.JPG" height="100"> |
 
 # Fasteners
