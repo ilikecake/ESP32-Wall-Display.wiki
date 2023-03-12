@@ -11,19 +11,11 @@ The case is designed to be 3D printed. It consists of six parts.
 
 Files to print are located [here](https://github.com/ilikecake/ESP32-Wall-Display/tree/main/printed%20parts), or uploaded to [Thingiverse](https://www.thingiverse.com/).
 
-Print settings largely don't matter. I printed these parts in PLA at .2mm layer height. The parts should be oriented properly in the .STL files. However, it is important to note that the base has embedded nuts. The print should not use support, and the print will need to be paused at three points to install the nuts.
+Print settings largely don't matter. I printed these parts in PLA at .2mm layer height. The parts should be oriented properly in the .STL files. However, it is important to note that the front case has embedded nuts. The print should not use support, and the print will need to be paused to install the nuts.
 
-The first pause will be at 2.92mm off the build plate to install the nuts for the CPU and sensor holders. You will need to install two #2-56 nuts (red boxes), and two #4-40 nuts (purple boxes).
+Pause the print at 3.84mm off the build plate to install four of the #2 hex nuts (red boxes).
 
-<img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/3DP-base_nuts_step_1.JPG" height="300">
-
-The second pause is at 9.65mm off the build plate to install three #4-40 nuts in the front case.
-
-<img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/3DP-base_nuts_step_2.JPG" height="300">
-
-The final pause is at 15.67mm off the build plate to install three #8-32 nuts.
-
-<img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/3DP-base_nuts_step_3.JPG" height="300">
+<img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/printing_embedded_nuts.JPG" height="300">
 
 The method of implementing this pause will vary based on your slicing software. I use simplify 3D. To implement a pause in Simplify 3D:
 
@@ -33,7 +25,7 @@ First, use the preview feature to determine the layer at which we need to pause.
 
 in the image below, I am pausing at layer 87 and 319.
 
-[<img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/3DP-Simplify3D_settings_labeled.jpg" height="300">](https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/3DP-Simplify3D_settings_labeled.jpg)
+[<img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/printing_Simplify3D_settings_labeled.jpg" height="300">](https://[github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/3DP-Simplify3D_settings_labeled.jpg](https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/printing_Simplify3D_settings_labeled.jpg))
 
 That command will pause the print, move the print head up a bit, and to the back-left of the print bed out of the way. Note that it also retracts a few mm of filament. You will want to manually push the filament back to the nozzle before resuming the print.
 
