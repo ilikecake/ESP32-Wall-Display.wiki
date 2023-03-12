@@ -25,7 +25,7 @@ First, use the preview feature to determine the layer at which we need to pause.
 
 in the image below, I am pausing at layer 87 and 319.
 
-[<img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/9906210794993364f14364260878898d8ac7ebe8/assets/printing_Simplify3D_settings_labeled.jpg" height="300">](https://github.com/ilikecake/ESP32-Wall-Display/blob/9906210794993364f14364260878898d8ac7ebe8/assets/printing_Simplify3D_settings_labeled.jpg)
+[<img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/9906210794993364f14364260878898d8ac7ebe8/assets/printing_Simplify3D_settings_labeled.jpg" height="300">](https://raw.githubusercontent.com/ilikecake/ESP32-Wall-Display/9906210794993364f14364260878898d8ac7ebe8/assets/printing_Simplify3D_settings_labeled.jpg)
 
 That command will pause the print, move the print head up a bit, and to the back-left of the print bed out of the way. Note that it also retracts a few mm of filament. You will want to manually push the filament back to the nozzle before resuming the print.
 
