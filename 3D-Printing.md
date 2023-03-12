@@ -2,15 +2,14 @@ The case is designed to be 3D printed. It consists of six parts.
 
 | Part | Quantity | Picture |
 | --- | --- | --- |
-| Base | 1 | <img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/3DP-Base.JPG" height="100"> |
-| Fin | 4 | <img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/3DP-Fin.JPG" height="100"> |
-| Cap | 1 | <img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/3DP-Cap.JPG" height="100"> |
-| Sensor Holder | 1 | <img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/3DP-Sensor_holder.JPG" height="100"> |
-| CPU Holder | 1 | <img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/3DP-CPU_Holder.JPG" height="100"> |
-| CPU Cover | 1 | <img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/3DP-CPU_cover.JPG" height="100"> |
+| Case Front | 1 | <img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/Printing_case_front.JPG" height="100"> |
+| Case Back | 1 | <img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/printing_case_back.JPG" height="100"> |
+| Button 1 | 1 | <img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/Printing_Button1.JPG" height="100"> |
+| Button 2 | 1 | <img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/Printing_Button2.JPG" height="100"> |
+| Display Holder 1 | 1 | <img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/printing_display_holder1.JPG" height="100"> |
+| Display Holder 2 | 2 | <img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/printing_display_holder2.JPG" height="100"> |
 
-
-Files to print are located [here](https://github.com/ilikecake/ESP32-Weather-Station/tree/main/Printed%20Parts), or uploaded to [Thingiverse](https://www.thingiverse.com/thing:5813076).
+Files to print are located [here](https://github.com/ilikecake/ESP32-Wall-Display/tree/main/printed%20parts), or uploaded to [Thingiverse](https://www.thingiverse.com/).
 
 Print settings largely don't matter. I printed these parts in PLA at .2mm layer height. The parts should be oriented properly in the .STL files. However, it is important to note that the base has embedded nuts. The print should not use support, and the print will need to be paused at three points to install the nuts.
 
