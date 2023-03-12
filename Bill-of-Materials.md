@@ -13,20 +13,15 @@ This is a list of all the parts needed to make this project. Many of the smaller
 | [USB Power Entry PCB](https://oshpark.com/shared_projects/DeTFANqL)<br>Custom PCB designed by me. | <img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/BOM_USB_PCB.jpg" height="100"> |
 | [USB Type C Plug](https://www.digikey.com/en/products/detail/cui-devices/UJC-VP-3-SMT-TR/14310511) | <img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/BOM_USB_TYPE_C_Plug.jpg" height="100"> |
 | [Resistors, 5.1K, 603 Size](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RMCF0603FT5K10/1760908)<br>You need two of these. | <img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/BOM_5.1K_Resistor.jpg" height="50"><img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/BOM_5.1K_Resistor.jpg" height="50"> |
-
+| [Lightpipe](https://www.digikey.com/en/products/detail/visual-communications-company-vcc/LFC012CTP/5156886) | <img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/BOM_Lightpipe.jpg" height="50"> |
 
 # Fasteners
 I bought these parts from McMaster-Carr. The links below are for packages of more than one, so you only need to buy one of each.
-| Part | P/N | Quantity | Where Used |
-| --- | --- | --- | --- |
-| [PHMS, #2-56, 3/8” Length, CRES](https://www.mcmaster.com/91772A079/) | 91772A079 | 2 | CPU Holder |
-| [Nut, #2-56, 3/16” Hex, CRES](https://www.mcmaster.com/91841A003/) | 91841A003 | 2 | CPU Holder |
-| [Heat Set Insert, #4-40](https://www.mcmaster.com/93365A120/) | 93365A120 | 1 | BME280 Mounting |
-| [PHMS, #4-40, .3125” Length, CRES](https://www.mcmaster.com/91772A107/) | 91772A107 | 6 | BME280 Mount, Sensor Holder Mount, CPU Cover Mount |
-| [Nut, #4-40, .25” Hex, CRES](https://www.mcmaster.com/91841A005/) | 91841A005 | 5 | Sensor Holder Mount, CPU Cover Mount |
-| [FHMS, #8-32, 3.5” Length, CRES](https://www.mcmaster.com/91771A211/) | 91771A211 | 3 | Wing Holders |
-| [Nut, #8-32, 11/32 Hex, CRES](https://www.mcmaster.com/91841A009/) | 91841A009 | 3 | Wing Holders |
-
+| Part | P/N | Quantity | 
+| --- | --- | --- | 
+| [Nut, #2-56, 3/16” Hex, CRES](https://www.mcmaster.com/91841A003/) | 91841A003 | 10 | 
+| [PHMS, #2-56, 1/4” Length, CRES](https://www.mcmaster.com/91772A077/) | 91772A077 | 10 | 
+| [Self Tapping Screw, #2, 3/16” Length, CRES](https://www.mcmaster.com/99461A710/) | 99461A710 | 1 | 
 
 # Optional Parts
 The connectors and contacts below I used to connect the device to the power supply. Feel free to use something else if you prefer.
