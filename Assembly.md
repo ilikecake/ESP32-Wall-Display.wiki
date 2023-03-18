@@ -1,42 +1,48 @@
-Once you have the various parts wired together, you are ready to do the final assembly.
+Once you have verified that the software is working correctly, you can install everything in the case.
 
-### Step 1. Install the heat set insert
-Install the heat set insert into the sensor holder. Set the heat set insert on the part and use a hot soldering iron to push it into the plastic.
+### Step 1. Install nuts into the parts.
+Slide the #2-56 nuts into the slots in the case front and back. for the front, you will need two nuts and for the back you will need four.
 
-<img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/Assy-Heat_set_insert.JPG" height="200">
+<img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/assembly_step1_back.JPG" height="200"><img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/assembly_step1_front.JPG" height="200">
 
-### Step 2. Install the sensor arm
-Using two of the #4-40 PHMS, install the sensor arm onto the base. Don't go crazy tightening these screws, just make them snug.
+### Step 2. Install light pipe
+Press the light pipe into the hole in the front case. The light pipe should be a tight fit but slide all the way to the flange. If the fit is too tight, use a small knife to make the hole slightly larger.
 
-<img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/Assy-install_sensor_arm.JPG" height="200">
+<img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/assembly_step2_lightpipe.JPG" height="200">
 
-### Step 3. Install the CPU
-Set the QT PY ESP32 into the slot in the orientation shown. Set the CPU holder part on top and use the two #2-56 PHMS to secure the CPU.
+### Step 3. Install the two buttons into the case.
+Place the two buttons into the case as shown. Depending on the tolerances on your 3D printer, you may need to shave a bit off the holes to make them fit freely. You won't want these to be too tight or you won't be able to use the buttons.
 
-<img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/Assy-install_CPU.JPG" height="200">
+<img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/assembly_step3_buttons.JPG" height="200">
 
-### Step 4. Install the sensor
-Install the BME280 onto the sensor arm with one of the #4-40 PHMS.
+### Step 4. Arrange the power wires.
+If you haven't already, install the OLED to the feather. Be careful not to press on the glass of the OLED when pushing them together. If you attached the power wires to the front of the OLED, route them as shown below.
 
-<img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/Assy-install_BME280.JPG" height="200">
+<img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/assembly_step4_power_wires.JPG" height="200">
 
-### Step 5. Arrange the wires.
-Arrange the wires. The power and sensor wires should exit the CPU box as shown. The wire connecting to the antenna should exit through the small opening on the other side of the CPU box.
+I had good luck using Kapton tape to hold the wires to the side of the headers during install. You don't have to do this, but they will be hard to keep in place if you don't.
 
-<img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/Assy-arrange_wires_1.JPG" height="300">  <img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/Assy-arrange_wires_2.JPG" height="300">
+### Step 5. Install the USB port.
+Slide the USB port PCB into the front case as shown below. The PCB should end up flush with the plastic. Secure with two of the #2-56 PHMS.
 
-If you want, at this time you can remove the backing paper from the antenna and stick it down to the base.
+<img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/assembly_step5_USB_port.JPG" height="300">
 
-### Step 6. Install the CPU cover
-Set the CPU cover onto the top of the CPU box and push down into place. Make sure that the wires do not get pinched as you push down the cover. When the cover is in place, install the last three #4-40 screws to hold it in place.
+### Step 6. Install the BME280 sensor.
+It is easier to do this step with the BME280 sensor disconnected from the feather. Put BME280 sensor PCB into the cutout on the side of the front case. Secure with the #2 self tapping screw.
 
-<img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/Assy-cpu_cover.JPG" height="300">
+<img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/assembly_step6_BME280.JPG" height="300">
 
-### Step 7. Install the fins and cap.
-_Note that you won't want to do this right now_, but if you want to do a dry run of the assembly, you can install the fins and cap. Stack the fins onto the base one at a time. Make sure they slot together tightly.
+### Step 7. Install the display and feather.
+Set the display and feather down into the case as shown. If you disconnected the BME280 sensor to install it, you will need to reconnect before you set the display down. The display PCB should fit into a small cutout in the front case.
 
-<img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/Assy-fins1.JPG" height="300">
+<img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/assembly_step7_display.JPG" height="300">
 
-After all the wings, slot the cap onto the top and use the three #8 FHMS through all the parts.
+before continuing, loosely hold the feather and display in place and flip the case over. Make sure the display is centered in the cutout on the front. You can also try the buttons and make sure they don't stick.
 
-<img src="https://github.com/ilikecake/ESP32-Weather-Station/blob/main/Assets/Assy-fins2.JPG" height="300">
+take the longer of the display holder parts and set it on top of the display PCB on the side away from the buttons. Use two #2-56 PHMS to secure it in place.
+
+<img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/assembly_step7_long_support.JPG" height="300">
+
+take the two smaller display holder parts and set them down on the display PCB on the side with the buttons. Arrange them as shown and use two #2-56 PHMS to secure them in place.
+
+<img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/assembly_step7_short_support.JPG" height="300">
