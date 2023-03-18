@@ -1,4 +1,4 @@
-You will want to complete the software installation after the wiring is complete, but before you install the QT PY into the case.
+You will want to complete the software installation after the wiring is complete, but before you install the parts in the case.
 
 ### Step 1. 
 Follow the directions [here](https://learn.adafruit.com/adafruit-esp32-s3-feather/circuitpython) to install circuit python onto the Feather. I used Circuit Python V8.0.3, as the latest stable version at the time of writing. If you use a different version, you may need to update the libraries below.
