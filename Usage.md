@@ -7,6 +7,7 @@ When the display is blanked, pressing either button will wake the display and sh
 When the display is on:
 * The top button will switch the display to show the remote sensor reading.
 * The bottom button will toggle between showing the local sensor readings from the BME280 sensor and showing a status screen with device info.
+* Both buttons will report a button press to home assistant
 
 There is a small hole below the two buttons that provides access to the reset button of the device. Stick a paperclip or other thin object in here to hard reset the device.
 
@@ -21,6 +22,28 @@ The device uses MQTT discovery to configure Home Assistant without you having to
 The entities can be configured and used for whatever you want from there.
 
 <img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/usage_HASS_entities.JPG" height="200">
+
+Button presses are sent to Home Assistant as MQTT Device Triggers. They are referred to as 'Upper Button' and 'Lower Button'.
+
+The RGB LED will listen to MQTT messages on the topic defined in secrets.py. An RGB LED should be defined in Home Assistant similar to below.
+```
+    - name: "Status RGB LED"
+      state_topic: "home/status/light/status"
+      command_topic: "home/status/light/switch"
+      brightness_state_topic: "home/status/brightness/status"
+      brightness_command_topic: "home/status/brightness/set"
+      rgb_state_topic: "home/status/rgb/status"
+      rgb_command_topic: "home/status/rgb/set"
+      state_value_template: "{{ value_json.state }}"
+      brightness_value_template: "{{ value_json.brightness }}"
+      rgb_value_template: "{{ value_json.rgb | join(',') }}"
+      qos: 0
+      payload_on: "ON"
+      payload_off: "OFF"
+      optimistic: true
+      retain: true
+```
+In the above code, the 'device_status_topic' is 'home/status/'. Any change to the state of this RGB LED will be mirrored by the pixel on the device.
 
 # Error handling
 The device should be able to gracefully handle various errors. When an error is encountered, the RGB LED will be used to indicate the error. The OLED should also give more details on the error.
