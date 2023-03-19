@@ -9,9 +9,11 @@ The case is designed to be 3D printed. It consists of six parts.
 | Display Holder 1 | 1 | <img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/printing_display_holder1.JPG" height="100"> |
 | Display Holder 2 | 2 | <img src="https://github.com/ilikecake/ESP32-Wall-Display/blob/main/assets/printing_display_holder2.JPG" height="100"> |
 
-Files to print are located [here](https://github.com/ilikecake/ESP32-Wall-Display/tree/main/printed%20parts), or uploaded to [Thingiverse](https://www.thingiverse.com/).
+Files to print are located [here](https://github.com/ilikecake/ESP32-Wall-Display/tree/main/printed%20parts), or uploaded to [Thingiverse](https://www.thingiverse.com/) <-- not yet...
 
-Print settings largely don't matter. I printed these parts in PLA at .2mm layer height. The parts should be oriented properly in the .STL files. However, it is important to note that the front case has embedded nuts. The print should not use support, and the print will need to be paused to install the nuts.
+Print settings largely don't matter. I printed these parts in PLA at .2mm layer height. The parts should be oriented properly in the .STL files. I suggest printing the small buttons individually from the rest of the parts to minimize distortion. Also, use different color plastic for these if you can, it will make the buttons easier to see in the final part. 
+
+It is important to note that the front case has embedded nuts. The print should not use support, and the print will need to be paused to install the nuts.
 
 Pause the print at 3.84mm off the build plate to install four of the #2 hex nuts (red boxes).
 
